@@ -1,6 +1,5 @@
 "use client";
 import Image from "next/image";
-
 export default function ChairmanPage() {
   return (
     <>
@@ -19,8 +18,6 @@ export default function ChairmanPage() {
               "Serving society with compassion and vision."
             </p>
           </section>
-
-          {/* 2. About the Chairman */}
           <section className="py-20 px-6 max-w-6xl mx-auto flex flex-col md:flex-row items-center gap-10">
             <div className="flex-1">
               <p className="mb-4">

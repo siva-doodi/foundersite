@@ -1,5 +1,6 @@
 import React from "react";
 import Image from 'next/image';
+import Text from "../ui/Text";
 const AboutSection = () => {
     return (
         <>
@@ -10,10 +11,9 @@ const AboutSection = () => {
                         <h2 className="w-[90%]  text-[48px] text-[#072366] font-[800] p-0">
                             We Are In A Mission To Help Helpless
                         </h2>
-                        <p className=" text-[#57667e] text-base leading-[30px] group-hover:text-white mt-2">Lorem ipsum dolor sit amet, consectetur adipisicing elit,mod tempor incididunt ut labore et dolore magna aliqua.
-                            Utnixm, quis nostrud exercitation ullamc. <br /><br />
-                            Lorem ipvsum dolor sit amext, consectetur adipisicing elit, smod tempor incididunt ut labore et dolore.
-                        </p>
+                        <Text variant="p">
+                                Lorem ipvsum dolor sit amext, consectetur adipisicing elit, smod tempor incididunt ut labore et dolore.
+                        </Text>
                         <button className="py-4 px-12 bg-[#09cc7f] text-white font-[500] mt-2">About Us</button>
                     </div>
                     <div className="w-full">

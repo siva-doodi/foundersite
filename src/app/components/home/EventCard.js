@@ -1,9 +1,14 @@
 import { FaClock, FaCalendarAlt, FaMapMarkerAlt } from 'react-icons/fa';
+import Text from '../ui/Text';
 const EventCard = () => {
   return (
     <>
       <section className="px-20 py-28 ">
-        <p className="text-center font-bold text-lg">What We Are Doing</p>
+        <div className='text-center'>
+          <Text variant='span'>
+            What We Are Doing
+          </Text>
+        </div>
         <div>
           <h2 className="text-[42px] text-[#072366] block font-[800] text-center">We Are In A Mission To </h2>
           <h2 className="text-[42px] text-[#072366] block font-[800] text-center">Help The Helpless</h2>
